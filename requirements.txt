@@ -1,0 +1,15 @@
+langchain
+langchain-ollama
+langchain-chroma
+langchain-core
+langchain-community
+langchain-text-splitters
+streamlit
+pandas
+numpy
+pypdf
+python-docx
+openpyxl
+unstructured
+chromadb
+python-dotenv
