@@ -68,20 +68,14 @@ The application will open in your web browser at `http://localhost:8501`
 - Select one or more documents (PDF, CSV, TXT, DOCX, XLSX)
 - Click "🔄 Process Documents" to analyze them
 
-### 2. Configure Settings
-Use the sidebar to:
-- **Select LLM Model**: Choose your preferred language model
-- **Select Embedding Model**: Choose embedding model for document processing
-- **Document Type**: Select context type for optimized responses
-
-### 3. Ask Questions
+### 2. Ask Questions
 - Type your question in the chat box
 - DocuMind AI will analyze your documents and provide accurate answers
 - Use the sample questions for inspiration
 
 ## 🔧 Configuration Options
 
-### Available Models
+### Available Models (just examples can explore more on ollama web page)
 
 **Language Models (LLM):**
 - `llama3.2` (Recommended) - Latest, most efficient
@@ -172,23 +166,6 @@ For processing multiple document sets:
 2. Ask questions and get answers
 3. Upload new documents to replace the knowledge base
 
-### API Integration
-The core DocuMindAI class can be imported and used in other Python projects:
-
-```python
-from main import DocuMindAI
-
-# Initialize
-agent = DocuMindAI(llm_model="llama3.2", embedding_model="mxbai-embed-large")
-
-# Load documents
-docs = agent.load_document("path/to/document.pdf", "pdf")
-agent.process_documents(docs)
-
-# Ask questions
-answer = agent.answer_question("What is the main topic?")
-print(answer)
-```
 
 ## 🤝 Contributing
 
@@ -200,27 +177,13 @@ We welcome contributions! Here's how you can help:
 4. **Improve UI**: Enhance the Streamlit interface
 5. **Documentation**: Help improve this README
 
-## 📝 License
-
-This project is open source and available under the MIT License.
-
 ## 🆘 Support
 
 - **Issues**: Report bugs or request features on GitHub
 - **Documentation**: Check this README for common solutions
 - **Community**: Join discussions in the Issues section
 
-## 🔄 Updates
-
-### Version 1.0.0
-- Initial release with multi-format document support
-- Streamlit web interface
-- Configurable Ollama models
-- Vector-based document search
-- Chat interface with history
-
----
-
 **Made with ❤️ for the open source community**
 
 *Happy querying with DocuMind AI! 🧠✨*
+
